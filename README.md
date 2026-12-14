@@ -19,7 +19,7 @@ I work for a Breton-based company, where I use Node.js, Vue.js, Rust and MongoDB
 - [fff3](https://github.com/kernoeb/fff3) : Ad-free Android and macOS app to control Bluetooth LED strips, with beat-synced music mode (**Kotlin**)
 - [squads-app](https://github.com/kernoeb/squads-app) : Alternative Android client for Teams & Outlook (**Kotlin**)
 - [SquadsMac](https://github.com/kernoeb/squads-mac) : Native macOS client for Teams & Outlook, built on squads-cli (**Swift**)
-- [Gitublo](https://github.com/kernoeb/gitublo) : Read-only Git dashboard for macOS and Linux: repositories, branches, merge requests and pipelines in one window (**Rust**)
+- [Gitublo](https://github.com/kernoeb/gitublo) : Read-only dashboard for all your Git repositories, merge requests and pipelines (**Rust**)
 - [telegramedia](https://github.com/kernoeb/telegramedia) : Android app to stream and download video and audio from your Telegram chats (**Kotlin**, TDLib, libmpv)
 
 #### 🤖 Bots
